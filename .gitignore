@@ -1,0 +1,16 @@
+# Build artifacts
+target/
+*.jar
+*.war
+*.ear
+
+# Log files
+*.log
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Maven
+.mvn/

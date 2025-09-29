@@ -1,0 +1,13 @@
+package com.example.taskmaster.service;
+
+import com.example.taskmaster.model.Task;
+import java.util.List;
+import java.util.Optional;
+
+public interface TaskService {
+    Task createTask(Task task);
+    List<Task> getAllTasks();
+    Optional<Task> getTaskById(Long id);
+    Optional<Task> updateTask(Long id, Task taskDetails);
+    boolean deleteTask(Long id);
+}
